@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v1.8.0",
     "stable_date": "2026-10-07T04:17:11.999Z",
-    "prerelease": "v2.0.0-dev.15",
-    "pre_date": "2026-11-25T17:26:13.731Z"
+    "prerelease": "v2.0.0-dev.16",
+    "pre_date": "2026-11-29T03:00:59.558Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.4.0",
     "stable_date": "2026-11-26T08:15:22Z",
-    "prerelease": "v2.5.0-dev.3",
-    "pre_date": "2026-11-28T08:30:19Z"
+    "prerelease": "v2.5.0-dev.5",
+    "pre_date": "2026-11-29T12:28:55Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -82,8 +82,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RookieEnough/De-Vanced",
-    "stable": "v1.6.4",
-    "stable_date": "2026-11-04T16:34:58Z",
+    "stable": "v1.6.5",
+    "stable_date": "2026-11-29T08:57:44Z",
     "prerelease": "v1.6.5-dev.1",
     "pre_date": "2026-11-28T13:57:17Z"
   },
@@ -172,8 +172,8 @@
     "repo": "crimera/piko",
     "stable": "v3.11.1",
     "stable_date": "2026-11-10T12:59:39Z",
-    "prerelease": "v3.12.0-dev.6",
-    "pre_date": "2026-11-23T08:00:05Z"
+    "prerelease": "v3.12.0-dev.7",
+    "pre_date": "2026-11-29T05:53:48Z"
   },
   "dh6k/morphe-patches": {
     "beta": "v1.6.0-dev.6",
@@ -216,8 +216,8 @@
     "repo": "franticg33k/morphe-patches",
     "stable": "v1.7.2",
     "stable_date": "2026-11-03T12:15:43Z",
-    "prerelease": "v1.7.3-dev.1",
-    "pre_date": "2026-11-23T15:46:40Z"
+    "prerelease": "v1.8.0-dev.2",
+    "pre_date": "2026-11-29T02:38:39Z"
   },
   "hoo-dles/morphe-patches": {
     "beta": "v1.44.0-dev.2",
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.90.0",
     "stable_date": "2026-11-29T00:24:24Z",
-    "prerelease": "v1.90.0-dev.5",
-    "pre_date": "2026-11-29T00:07:55Z"
+    "prerelease": "v1.91.0-dev.1",
+    "pre_date": "2026-11-29T10:29:31Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
