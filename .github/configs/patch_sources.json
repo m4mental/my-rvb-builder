@@ -247,10 +247,10 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.89.0",
-    "stable_date": "2026-11-27T00:23:38Z",
-    "prerelease": "v1.90.0-dev.2",
-    "pre_date": "2026-11-28T12:48:10Z"
+    "stable": "v1.90.0",
+    "stable_date": "2026-11-29T00:24:24Z",
+    "prerelease": "v1.90.0-dev.5",
+    "pre_date": "2026-11-29T00:07:55Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -269,8 +269,8 @@
     "blocked": false,
     "host": "github",
     "repo": "instafel/pc-rel",
-    "stable": "1149fe2-4.7.0",
-    "stable_date": "2026-11-26T20:55:28Z",
+    "stable": "1fd6fff-4.7.0",
+    "stable_date": "2026-11-28T17:19:05Z",
     "prerelease": "",
     "pre_date": ""
   },
