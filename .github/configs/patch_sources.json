@@ -18,8 +18,8 @@
     "repo": "BholeyKaBhakt/revanced-patches-xtra",
     "stable": "v2.16.5",
     "stable_date": "2026-11-29T22:22:33Z",
-    "prerelease": "v2.16.5-dev.1",
-    "pre_date": "2026-11-29T22:20:43Z"
+    "prerelease": "v2.17.0-dev.1",
+    "pre_date": "2026-11-30T08:37:02Z"
   },
   "IMXEren/mix-patches": {
     "beta": "v1.7.2-dev.1",
@@ -247,10 +247,10 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.91.0",
-    "stable_date": "2026-11-29T20:34:26Z",
-    "prerelease": "v1.92.0-dev.2",
-    "pre_date": "2026-11-29T21:45:50Z"
+    "stable": "v1.92.0",
+    "stable_date": "2026-11-30T07:25:43Z",
+    "prerelease": "v1.93.0-dev.3",
+    "pre_date": "2026-11-30T08:38:36Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v4.5.0",
     "stable_date": "2026-11-26T09:22:28Z",
-    "prerelease": "v4.5.0-dev.7",
-    "pre_date": "2026-11-25T08:46:00Z"
+    "prerelease": "v4.6.0-dev.1",
+    "pre_date": "2026-11-30T07:24:12Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
