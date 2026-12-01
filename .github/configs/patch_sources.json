@@ -16,8 +16,8 @@
     "blocked": false,
     "host": "github",
     "repo": "BholeyKaBhakt/revanced-patches-xtra",
-    "stable": "v2.16.5",
-    "stable_date": "2026-11-29T22:22:33Z",
+    "stable": "v2.17.0",
+    "stable_date": "2026-11-30T11:00:15Z",
     "prerelease": "v2.17.0-dev.1",
     "pre_date": "2026-11-30T08:37:02Z"
   },
@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v1.8.0",
     "stable_date": "2026-10-07T04:17:11.999Z",
-    "prerelease": "v2.0.0-dev.16",
-    "pre_date": "2026-11-29T03:00:59.558Z"
+    "prerelease": "v2.0.0-dev.17",
+    "pre_date": "2026-11-30T22:02:35.894Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.4.0",
     "stable_date": "2026-11-26T08:15:22Z",
-    "prerelease": "v2.5.0-dev.5",
-    "pre_date": "2026-11-29T12:28:55Z"
+    "prerelease": "v2.5.0-dev.7",
+    "pre_date": "2026-11-30T10:33:49Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.61.2",
-    "stable_date": "2026-11-25T23:20:06Z",
+    "stable": "v1.62.0",
+    "stable_date": "2026-11-30T22:36:54Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -247,10 +247,10 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.92.0",
-    "stable_date": "2026-11-30T07:25:43Z",
-    "prerelease": "v1.93.0-dev.3",
-    "pre_date": "2026-11-30T08:38:36Z"
+    "stable": "v1.93.0",
+    "stable_date": "2026-11-30T12:21:56Z",
+    "prerelease": "v1.94.0-dev.1",
+    "pre_date": "2026-11-30T17:40:45Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v4.5.0",
     "stable_date": "2026-11-26T09:22:28Z",
-    "prerelease": "v4.6.0-dev.1",
-    "pre_date": "2026-11-30T07:24:12Z"
+    "prerelease": "v4.6.0-dev.2",
+    "pre_date": "2026-11-30T23:32:34Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
