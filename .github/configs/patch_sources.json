@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v1.8.0",
     "stable_date": "2026-10-07T04:17:11.999Z",
-    "prerelease": "v2.0.0-dev.18",
-    "pre_date": "2026-12-02T03:28:32.320Z"
+    "prerelease": "v2.0.0-dev.19",
+    "pre_date": "2026-12-02T22:29:03.497Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.4.0",
     "stable_date": "2026-11-26T08:15:22Z",
-    "prerelease": "v2.5.0-dev.9",
-    "pre_date": "2026-12-02T10:45:07Z"
+    "prerelease": "v2.5.0-dev.11",
+    "pre_date": "2026-12-03T12:45:15Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -60,10 +60,10 @@
     "blocked": false,
     "host": "github",
     "repo": "PrathxmOp/Prathxm-Patches",
-    "stable": "v1.20.0",
-    "stable_date": "2026-12-02T18:00:31Z",
-    "prerelease": "v1.20.1-dev.2",
-    "pre_date": "2026-12-02T20:52:25Z"
+    "stable": "v1.21.0",
+    "stable_date": "2026-12-03T12:44:58Z",
+    "prerelease": "v1.21.0-dev.1",
+    "pre_date": "2026-12-03T08:13:18Z"
   },
   "Quantro100/Morphe-patches": {
     "beta": "",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.62.3",
-    "stable_date": "2026-12-02T19:17:22Z",
+    "stable": "v1.63.0",
+    "stable_date": "2026-12-03T17:28:02Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -247,10 +247,10 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.95.0",
-    "stable_date": "2026-12-02T08:51:22Z",
-    "prerelease": "v1.96.0-dev.8",
-    "pre_date": "2026-12-02T21:13:11Z"
+    "stable": "v1.96.0",
+    "stable_date": "2026-12-03T07:17:18Z",
+    "prerelease": "v1.97.0-dev.5",
+    "pre_date": "2026-12-03T21:42:03Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -269,8 +269,8 @@
     "blocked": false,
     "host": "github",
     "repo": "instafel/pc-rel",
-    "stable": "1fd6fff-4.7.0",
-    "stable_date": "2026-11-28T17:19:05Z",
+    "stable": "5c71688-4.7.0",
+    "stable_date": "2026-12-03T16:56:29Z",
     "prerelease": "",
     "pre_date": ""
   },
