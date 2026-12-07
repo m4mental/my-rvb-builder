@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v2.0.0",
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "prerelease": "v2.0.1-dev.2",
-    "pre_date": "2026-12-06T21:27:20.495Z"
+    "prerelease": "v2.0.1-dev.3",
+    "pre_date": "2026-12-07T07:09:39.977Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v4.7.0",
     "stable_date": "2026-12-02T21:01:01Z",
-    "prerelease": "v5.0.0-dev.1",
-    "pre_date": "2026-12-06T09:39:01Z"
+    "prerelease": "v5.0.0-dev.2",
+    "pre_date": "2026-12-07T07:47:52Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
