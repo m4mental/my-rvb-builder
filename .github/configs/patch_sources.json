@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v2.0.0",
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "prerelease": "v2.1.0-dev.1",
-    "pre_date": "2026-12-08T14:16:51.121Z"
+    "prerelease": "v2.1.0-dev.2",
+    "pre_date": "2026-12-08T17:13:41.575Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.100.0",
     "stable_date": "2026-12-08T14:18:42Z",
-    "prerelease": "v1.100.0-dev.4",
-    "pre_date": "2026-12-08T12:05:36Z"
+    "prerelease": "v1.101.0-dev.1",
+    "pre_date": "2026-12-08T21:22:00Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v4.7.0",
     "stable_date": "2026-12-02T21:01:01Z",
-    "prerelease": "v5.0.0-dev.2",
-    "pre_date": "2026-12-07T07:47:52Z"
+    "prerelease": "v5.0.0-dev.5",
+    "pre_date": "2026-12-08T23:52:08Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
