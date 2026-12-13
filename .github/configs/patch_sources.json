@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.5.0",
     "stable_date": "2026-12-04T08:52:51Z",
-    "prerelease": "v2.6.0-dev.11",
-    "pre_date": "2026-12-12T07:49:07Z"
+    "prerelease": "v2.6.0-dev.12",
+    "pre_date": "2026-12-13T08:40:59Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.65.0",
-    "stable_date": "2026-12-12T03:25:17Z",
+    "stable": "v1.67.0",
+    "stable_date": "2026-12-13T04:27:51Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.103.0",
     "stable_date": "2026-12-12T13:11:16Z",
-    "prerelease": "v1.103.0-dev.6",
-    "pre_date": "2026-12-12T13:04:08Z"
+    "prerelease": "v1.104.0-dev.7",
+    "pre_date": "2026-12-13T02:13:23Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.0.1",
     "stable_date": "2026-12-11T02:00:33Z",
-    "prerelease": "v5.1.0-dev.1",
-    "pre_date": "2026-12-12T02:21:17Z"
+    "prerelease": "v5.1.0-dev.3",
+    "pre_date": "2026-12-12T23:43:33Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
