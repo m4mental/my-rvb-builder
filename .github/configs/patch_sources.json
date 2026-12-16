@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.6.0",
     "stable_date": "2026-12-14T09:40:44Z",
-    "prerelease": "v2.7.0-dev.2",
-    "pre_date": "2026-12-15T16:26:57Z"
+    "prerelease": "v2.7.0-dev.4",
+    "pre_date": "2026-12-16T08:25:43Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.69.0",
-    "stable_date": "2026-12-13T23:56:51Z",
+    "stable": "v1.69.1",
+    "stable_date": "2026-12-16T02:47:13Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -247,8 +247,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.105.0",
-    "stable_date": "2026-12-15T00:06:56Z",
+    "stable": "v1.106.0",
+    "stable_date": "2026-12-16T08:53:02Z",
     "prerelease": "v1.106.0-dev.4",
     "pre_date": "2026-12-15T19:39:01Z"
   },
