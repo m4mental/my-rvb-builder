@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.107.0",
     "stable_date": "2026-12-17T12:50:06Z",
-    "prerelease": "v1.108.0-dev.1",
-    "pre_date": "2026-12-17T18:20:08Z"
+    "prerelease": "v1.108.0-dev.2",
+    "pre_date": "2026-12-17T21:28:16Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
