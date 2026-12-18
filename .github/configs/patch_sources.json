@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.6.0",
     "stable_date": "2026-12-14T09:40:44Z",
-    "prerelease": "v2.7.0-dev.5",
-    "pre_date": "2026-12-17T09:11:58Z"
+    "prerelease": "v2.7.0-dev.6",
+    "pre_date": "2026-12-18T09:37:45Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -214,10 +214,10 @@
     "blocked": false,
     "host": "github",
     "repo": "franticg33k/morphe-patches",
-    "stable": "v1.8.1",
-    "stable_date": "2026-12-01T15:50:23Z",
-    "prerelease": "v1.8.1-dev.1",
-    "pre_date": "2026-12-01T15:00:38Z"
+    "stable": "v1.8.2",
+    "stable_date": "2026-12-18T11:18:49Z",
+    "prerelease": "v1.8.2-dev.3",
+    "pre_date": "2026-12-18T09:49:06Z"
   },
   "hoo-dles/morphe-patches": {
     "beta": "v1.44.0-dev.2",
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.107.0",
     "stable_date": "2026-12-17T12:50:06Z",
-    "prerelease": "v1.108.0-dev.2",
-    "pre_date": "2026-12-17T21:28:16Z"
+    "prerelease": "v1.108.0-dev.4",
+    "pre_date": "2026-12-18T08:12:44Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
