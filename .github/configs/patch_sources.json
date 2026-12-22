@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.7.0",
     "stable_date": "2026-12-22T10:31:41Z",
-    "prerelease": "v2.7.0-dev.15",
-    "pre_date": "2026-12-22T08:24:10Z"
+    "prerelease": "v2.8.0-dev.1",
+    "pre_date": "2026-12-22T16:42:09Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -82,8 +82,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RookieEnough/De-Vanced",
-    "stable": "v1.6.6",
-    "stable_date": "2026-11-29T15:40:09Z",
+    "stable": "v1.6.7",
+    "stable_date": "2026-12-22T16:49:14Z",
     "prerelease": "v1.6.6-dev.1",
     "pre_date": "2026-11-29T14:31:49Z"
   },
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.72.3",
-    "stable_date": "2026-12-20T17:56:07Z",
+    "stable": "v1.72.5",
+    "stable_date": "2026-12-22T13:10:46Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -115,8 +115,8 @@
     "blocked": false,
     "host": "github",
     "repo": "anddea/revanced-patches",
-    "stable": "v5.0.0-dev.5",
-    "stable_date": "2026-12-18T17:11:59Z",
+    "stable": "v5.0.0-dev.6",
+    "stable_date": "2026-12-22T18:02:10Z",
     "prerelease": "v4.4.0-dev.9",
     "pre_date": "2026-11-23T10:46:28Z"
   },
@@ -172,8 +172,8 @@
     "repo": "crimera/piko",
     "stable": "v3.12.0",
     "stable_date": "2026-12-06T15:00:52Z",
-    "prerelease": "v3.13.0-dev.3",
-    "pre_date": "2026-12-19T21:53:07Z"
+    "prerelease": "v3.13.0-dev.4",
+    "pre_date": "2026-12-22T17:59:03Z"
   },
   "dh6k/morphe-patches": {
     "beta": "v1.6.0-dev.6",
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.109.0",
     "stable_date": "2026-12-21T00:11:55Z",
-    "prerelease": "v1.110.0-dev.4",
-    "pre_date": "2026-12-22T00:23:25Z"
+    "prerelease": "v1.110.0-dev.6",
+    "pre_date": "2026-12-22T19:00:32Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
