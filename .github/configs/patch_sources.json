@@ -38,10 +38,10 @@
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
-    "stable": "v2.6.0",
-    "stable_date": "2026-12-14T09:40:44Z",
-    "prerelease": "v2.7.0-dev.12",
-    "pre_date": "2026-12-21T19:06:14Z"
+    "stable": "v2.7.0",
+    "stable_date": "2026-12-22T10:31:41Z",
+    "prerelease": "v2.7.0-dev.15",
+    "pre_date": "2026-12-22T08:24:10Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -216,8 +216,8 @@
     "repo": "franticg33k/morphe-patches",
     "stable": "v1.8.2",
     "stable_date": "2026-12-18T11:18:49Z",
-    "prerelease": "v1.8.3-dev.2",
-    "pre_date": "2026-12-20T15:36:17Z"
+    "prerelease": "v1.9.0-dev.5",
+    "pre_date": "2026-12-22T07:47:25Z"
   },
   "hoo-dles/morphe-patches": {
     "beta": "v1.44.0-dev.2",
