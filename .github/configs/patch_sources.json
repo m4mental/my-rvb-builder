@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v2.0.0",
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "prerelease": "v2.1.0-dev.9",
-    "pre_date": "2026-12-21T12:16:44.432Z"
+    "prerelease": "v2.1.0-dev.10",
+    "pre_date": "2026-12-23T18:08:55.173Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.7.0",
     "stable_date": "2026-12-22T10:31:41Z",
-    "prerelease": "v2.8.0-dev.1",
-    "pre_date": "2026-12-22T16:42:09Z"
+    "prerelease": "v2.8.0-dev.2",
+    "pre_date": "2026-12-23T12:46:04Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -172,8 +172,8 @@
     "repo": "crimera/piko",
     "stable": "v3.12.0",
     "stable_date": "2026-12-06T15:00:52Z",
-    "prerelease": "v3.13.0-dev.4",
-    "pre_date": "2026-12-22T17:59:03Z"
+    "prerelease": "v3.13.0-dev.5",
+    "pre_date": "2026-12-23T16:37:03Z"
   },
   "dh6k/morphe-patches": {
     "beta": "v1.6.0-dev.6",
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.110.0",
     "stable_date": "2026-12-23T00:09:22Z",
-    "prerelease": "v1.110.0-dev.7",
-    "pre_date": "2026-12-22T23:00:08Z"
+    "prerelease": "v1.111.0-dev.1",
+    "pre_date": "2026-12-23T12:57:55Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -293,8 +293,8 @@
     "repo": "jkennethcarino/adobo",
     "stable": "v2.0.1",
     "stable_date": "2026-11-21T17:19:34Z",
-    "prerelease": "v2.0.0-dev.9",
-    "pre_date": "2026-11-21T12:27:48Z"
+    "prerelease": "v2.1.0-dev.1",
+    "pre_date": "2026-12-23T15:37:42Z"
   },
   "kiraio-moe/Lain-Patches": {
     "beta": "v1.4.0-dev.3",
