@@ -313,10 +313,10 @@
     "blocked": false,
     "host": "github",
     "repo": "kondratjev/morphe-patches",
-    "stable": "v1.30.2",
-    "stable_date": "2026-12-19T15:25:32Z",
-    "prerelease": "v1.31.0-dev.3",
-    "pre_date": "2026-12-27T10:15:02Z"
+    "stable": "v1.31.0",
+    "stable_date": "2026-12-27T20:22:15Z",
+    "prerelease": "v1.31.0-dev.4",
+    "pre_date": "2026-12-27T20:16:54Z"
   },
   "kveld9/kveld-morphe-patches": {
     "beta": "",
