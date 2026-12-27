@@ -126,8 +126,8 @@
     "blocked": false,
     "host": "github",
     "repo": "arandomhooman/hoomans-morphe-patches",
-    "stable": "v1.56.1",
-    "stable_date": "2026-12-25T00:31:51Z",
+    "stable": "v1.56.2",
+    "stable_date": "2026-12-27T05:17:09Z",
     "prerelease": "v1.44.0-dev.4",
     "pre_date": "2026-08-13T04:04:19Z"
   },
@@ -203,8 +203,8 @@
     "blocked": false,
     "host": "github",
     "repo": "durgesh0505/chiggi_morphe_patches",
-    "stable": "v1.27.8",
-    "stable_date": "2026-11-09T19:03:42Z",
+    "stable": "v1.28.0",
+    "stable_date": "2026-12-27T00:52:49Z",
     "prerelease": "",
     "pre_date": ""
   },
@@ -247,8 +247,8 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.112.0",
-    "stable_date": "2026-12-26T00:08:11Z",
+    "stable": "v1.113.0",
+    "stable_date": "2026-12-27T00:10:20Z",
     "prerelease": "v1.113.0-dev.7",
     "pre_date": "2026-12-26T21:07:19Z"
   },
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.2.0",
     "stable_date": "2026-12-26T10:40:14Z",
-    "prerelease": "v5.2.0-dev.1",
-    "pre_date": "2026-12-23T23:59:58Z"
+    "prerelease": "v5.2.1-dev.1",
+    "pre_date": "2026-12-27T00:21:24Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
