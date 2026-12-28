@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v2.0.0",
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "prerelease": "v2.1.0-dev.13",
-    "pre_date": "2026-12-25T16:18:17.600Z"
+    "prerelease": "v2.1.0-dev.14",
+    "pre_date": "2026-12-28T00:52:45.060Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.73.0",
-    "stable_date": "2026-12-25T16:50:46Z",
+    "stable": "v1.73.2",
+    "stable_date": "2026-12-28T02:53:36Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.2.0",
     "stable_date": "2026-12-26T10:40:14Z",
-    "prerelease": "v5.2.1-dev.1",
-    "pre_date": "2026-12-27T00:21:24Z"
+    "prerelease": "v5.3.0-dev.2",
+    "pre_date": "2026-12-28T00:00:52Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
@@ -379,10 +379,10 @@
     "blocked": false,
     "host": "github",
     "repo": "rushiranpise/morphe-patches",
-    "stable": "v1.24.0",
-    "stable_date": "2026-12-16T17:57:20Z",
-    "prerelease": "v1.24.0-dev.1",
-    "pre_date": "2026-12-15T18:33:54Z"
+    "stable": "v1.25.0",
+    "stable_date": "2026-12-28T01:12:09Z",
+    "prerelease": "v1.25.0-dev.1",
+    "pre_date": "2026-12-28T00:34:38Z"
   },
   "shaun-the-sheep-patches/morphe-patches": {
     "beta": "v1.2.0-dev.1",
