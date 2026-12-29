@@ -172,8 +172,8 @@
     "repo": "crimera/piko",
     "stable": "v3.13.0",
     "stable_date": "2026-12-24T11:03:01Z",
-    "prerelease": "v3.13.0-dev.5",
-    "pre_date": "2026-12-23T16:37:03Z"
+    "prerelease": "v3.14.0-dev.1",
+    "pre_date": "2026-12-29T00:38:11Z"
   },
   "dh6k/morphe-patches": {
     "beta": "v1.6.0-dev.6",
@@ -216,8 +216,8 @@
     "repo": "franticg33k/morphe-patches",
     "stable": "v1.8.2",
     "stable_date": "2026-12-18T11:18:49Z",
-    "prerelease": "v1.9.0-dev.5",
-    "pre_date": "2026-12-22T07:47:25Z"
+    "prerelease": "v1.9.0-dev.6",
+    "pre_date": "2026-12-29T00:23:09Z"
   },
   "hoo-dles/morphe-patches": {
     "beta": "v1.44.0-dev.2",
@@ -280,8 +280,8 @@
     "blocked": false,
     "host": "github",
     "repo": "jasonwu1994/Gboard-patches",
-    "stable": "v5.2.0",
-    "stable_date": "2026-12-26T10:40:14Z",
+    "stable": "v5.3.0",
+    "stable_date": "2026-12-28T20:57:15Z",
     "prerelease": "v5.3.0-dev.2",
     "pre_date": "2026-12-28T00:00:52Z"
   },
