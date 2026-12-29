@@ -247,10 +247,10 @@
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.116.0",
-    "stable_date": "2026-12-29T08:38:19Z",
-    "prerelease": "v1.116.0-dev.2",
-    "pre_date": "2026-12-29T08:25:21Z"
+    "stable": "v1.117.0",
+    "stable_date": "2026-12-29T13:56:10Z",
+    "prerelease": "v1.118.0-dev.2",
+    "pre_date": "2026-12-29T21:16:17Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -293,8 +293,8 @@
     "repo": "jkennethcarino/adobo",
     "stable": "v2.0.1",
     "stable_date": "2026-11-21T17:19:34Z",
-    "prerelease": "v2.1.0-dev.4",
-    "pre_date": "2026-12-28T11:56:18Z"
+    "prerelease": "v2.1.0-dev.5",
+    "pre_date": "2026-12-29T15:36:47Z"
   },
   "kiraio-moe/Lain-Patches": {
     "beta": "v1.4.0-dev.3",
