@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.73.2",
-    "stable_date": "2026-12-28T02:53:36Z",
+    "stable": "v1.74.0",
+    "stable_date": "2026-12-30T03:07:24Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.117.0",
     "stable_date": "2026-12-29T13:56:10Z",
-    "prerelease": "v1.118.0-dev.2",
-    "pre_date": "2026-12-29T21:16:17Z"
+    "prerelease": "v1.118.0-dev.4",
+    "pre_date": "2026-12-29T22:45:02Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.3.0",
     "stable_date": "2026-12-28T20:57:15Z",
-    "prerelease": "v5.3.0-dev.2",
-    "pre_date": "2026-12-28T00:00:52Z"
+    "prerelease": "v5.4.0-dev.1",
+    "pre_date": "2026-12-30T01:54:34Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
