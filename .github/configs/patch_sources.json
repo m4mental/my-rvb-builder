@@ -29,8 +29,8 @@
     "repo": "IMXEren/mix-patches",
     "stable": "v2.0.0",
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "prerelease": "v2.1.0-dev.15",
-    "pre_date": "2026-12-30T12:15:01.690Z"
+    "prerelease": "v2.1.0-dev.16",
+    "pre_date": "2026-12-31T14:27:18.642Z"
   },
   "MorpheApp/morphe-patches": {
     "beta": "v1.44.0-dev.1",
@@ -40,8 +40,8 @@
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.8.0",
     "stable_date": "2026-12-25T12:28:12Z",
-    "prerelease": "v2.9.0-dev.7",
-    "pre_date": "2026-12-30T08:13:41Z"
+    "prerelease": "v2.9.0-dev.8",
+    "pre_date": "2026-12-31T11:40:05Z"
   },
   "Paresh-Maheshwari/paresh-patches": {
     "beta": "v1.20.0-dev.4",
@@ -82,8 +82,8 @@
     "blocked": false,
     "host": "github",
     "repo": "RookieEnough/De-Vanced",
-    "stable": "v2.0.0",
-    "stable_date": "2026-12-26T09:17:51Z",
+    "stable": "v2.0.1",
+    "stable_date": "2026-12-31T20:36:09Z",
     "prerelease": "v2.0.1-dev.1",
     "pre_date": "2026-12-30T18:31:52Z"
   },
@@ -104,8 +104,8 @@
     "blocked": false,
     "host": "github",
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.74.1",
-    "stable_date": "2026-12-30T13:35:05Z",
+    "stable": "v1.75.0",
+    "stable_date": "2026-12-31T16:27:24Z",
     "prerelease": "pv-v15-fix-260",
     "pre_date": "2026-10-25T23:57:43Z"
   },
@@ -172,8 +172,8 @@
     "repo": "crimera/piko",
     "stable": "v3.13.0",
     "stable_date": "2026-12-24T11:03:01Z",
-    "prerelease": "v3.14.0-dev.2",
-    "pre_date": "2026-12-30T18:32:56Z"
+    "prerelease": "v3.14.0-dev.3",
+    "pre_date": "2026-12-31T09:02:30Z"
   },
   "dh6k/morphe-patches": {
     "beta": "v1.6.0-dev.6",
@@ -249,8 +249,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.118.1",
     "stable_date": "2026-12-31T00:07:07Z",
-    "prerelease": "v1.118.1-dev.3",
-    "pre_date": "2026-12-30T23:27:05Z"
+    "prerelease": "v1.119.0-dev.3",
+    "pre_date": "2026-12-31T21:43:18Z"
   },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": "v0.8.0-dev.11",
@@ -280,8 +280,8 @@
     "blocked": false,
     "host": "github",
     "repo": "jasonwu1994/Gboard-patches",
-    "stable": "v5.3.0",
-    "stable_date": "2026-12-28T20:57:15Z",
+    "stable": "v5.4.0",
+    "stable_date": "2026-12-31T22:08:44Z",
     "prerelease": "v5.4.0-dev.3",
     "pre_date": "2026-12-31T05:18:30Z"
   },
@@ -291,10 +291,10 @@
     "blocked": false,
     "host": "github",
     "repo": "jkennethcarino/adobo",
-    "stable": "v2.0.1",
-    "stable_date": "2026-11-21T17:19:34Z",
-    "prerelease": "v2.1.0-dev.5",
-    "pre_date": "2026-12-29T15:36:47Z"
+    "stable": "v2.1.0",
+    "stable_date": "2026-12-31T14:40:37Z",
+    "prerelease": "v2.1.0-dev.7",
+    "pre_date": "2026-12-31T14:36:33Z"
   },
   "kiraio-moe/Lain-Patches": {
     "beta": "v1.4.0-dev.3",
