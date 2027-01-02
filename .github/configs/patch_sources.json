@@ -282,8 +282,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.4.0",
     "stable_date": "2026-12-31T22:08:44Z",
-    "prerelease": "v5.4.0-dev.3",
-    "pre_date": "2026-12-31T05:18:30Z"
+    "prerelease": "v5.5.0-dev.1",
+    "pre_date": "2027-01-02T04:33:45Z"
   },
   "jkennethcarino/adobo": {
     "beta": "v1.5.0-dev.2",
